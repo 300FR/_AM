@@ -2,7 +2,7 @@
   "schema": 1,
   "product": "AgenticManager",
   "version": "0.9.9",
-  "releasedAt": "2026-11-30T16:08:06.165217Z",
+  "releasedAt": "2026-11-30T17:17:34.354Z",
   "channel": "stable",
   "package": {
     "source": "3ddrive",
@@ -10,8 +10,8 @@
     "folderId": "48538D987DAF1C006A5F62D8000D1E2C",
     "fileId": "D0C143DCF1963A006B0D9F6400033C76",
     "filename": "Release_Agentic_Manager_V0.9.9.zip",
-    "sizeBytes": 107367736,
-    "sha256": "bbe6860a7e1492f57912414a52475925b013e83fd1b08f52e1f64b69723b3bf7"
+    "sizeBytes": 107376835,
+    "sha256": "9ea3021f10d1e7972346d63f5dba3e7eedbfa29e6675da319ce28a20aad9be13"
   },
   "policy": {
     "mandatory": false,
